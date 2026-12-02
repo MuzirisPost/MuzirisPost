@@ -32,7 +32,7 @@ header.top .wrap{display:flex;align-items:center;justify-content:space-between;h
 .row:hover h4{color:var(--gold)}
 .tag{display:inline-block;background:var(--gold);color:#fff;padding:2px 10px;font-weight:600;font-size:.82rem}
 .soon{color:var(--mute);font-size:.92rem;margin:16px 0 0}
-.art{padding-top:22px;padding-bottom:40px}
+.art{padding-top:44px;padding-bottom:48px}
 .tags{display:flex;gap:10px;align-items:center;font-weight:600;font-size:.85rem;margin-bottom:12px}
 .tags span+span{color:var(--navy)}
 .hed{font:700 clamp(1.8rem,6vw,2.6rem)/1.15 "Playfair Display",Georgia,serif;color:var(--navy);margin:0 0 14px}
