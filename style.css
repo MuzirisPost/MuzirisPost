@@ -82,3 +82,11 @@ figcaption{font-size:.82rem;color:var(--mute);padding:8px 18px 0}
 .totop:hover{background:var(--gold);color:var(--navy)}
 @media(min-width:780px){.fcols{grid-template-columns:1fr 1fr 1.6fr}.fwide{grid-column:auto}}
 .fsocial{display:flex;justify-content:center;gap:14px;margin-bottom:28px}.fsocial a{width:46px;height:46px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold)}.fsocial a:hover{background:var(--gold);color:var(--navy)}
+.topbar{background:#fff;border-bottom:1px solid var(--line)}
+.dateline{display:flex;justify-content:space-between;gap:10px;padding:9px 0;font-size:.8rem;font-weight:500;color:var(--mute);border-bottom:1px solid var(--line)}
+.ticker{display:flex;align-items:center;gap:0;overflow-x:auto;scrollbar-width:none;white-space:nowrap}
+.ticker::-webkit-scrollbar{display:none}
+.tlabel{display:flex;align-items:center;gap:8px;font-weight:700;font-size:.9rem;color:var(--navy);padding:12px 16px 12px 0;flex:none}
+.tlabel i{width:9px;height:9px;border-radius:50%;background:var(--gold);display:block}
+.ticker a{font-weight:600;font-size:.92rem;color:var(--char);padding:12px 16px;border-left:1px solid var(--line);flex:none}
+.ticker a:hover{color:var(--gold)}
