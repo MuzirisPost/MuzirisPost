@@ -124,3 +124,4 @@ figcaption{font-size:.82rem;color:var(--mute);padding:8px 18px 0}
 .notebody p{font:400 1rem/1.65 Inter,system-ui,sans-serif;margin:14px 0}
 .notebody a{border-bottom:2px solid var(--gold);font-weight:600}
 html{scroll-padding-top:12px}
+.body p.source a{border-bottom:2px solid var(--gold);font-weight:600;color:var(--navy)}
