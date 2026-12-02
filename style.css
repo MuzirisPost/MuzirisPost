@@ -50,8 +50,6 @@ figcaption{font-size:.82rem;color:var(--mute);padding:8px 18px 0}
 .about{background:#fff;border-top:1px solid var(--line);margin-top:36px;padding:34px 0}
 .about h3{font:700 1.4rem "Playfair Display",Georgia,serif;color:var(--navy);margin:0 0 8px}
 .about p{margin:0}
-footer{background:var(--navy);color:var(--ivory);padding:22px 0;font-size:.88rem}
-footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
 @media(min-width:780px){.hero,figure{margin-left:0;margin-right:0}.hero img,figure img{border-radius:4px 4px 0 0}figcaption{padding-left:0}.hero h2{margin:-46px 18px 0}}
 .aboutpg .dek{font-family:"Playfair Display",Georgia,serif;font-size:1.25rem}.body ul{font-family:"STIX Two Text",Georgia,serif;font-size:1.15rem;line-height:1.6;padding-left:1.2em;margin:0 0 1.1em}.body li{margin-bottom:.6em}.body p.sign{font:600 1.2rem "STIX Two Text",Georgia,serif;color:var(--navy);border-top:1px solid var(--line);padding-top:16px;margin-top:1.6em}.body .sign i{font-style:normal;color:var(--gold)}.about .more{margin-top:10px;font-weight:600}.about .more a{color:var(--navy);border-bottom:2px solid var(--gold)}
 .burger{background:none;border:0;width:44px;height:44px;display:flex;flex-direction:column;justify-content:center;gap:6px;padding:10px;cursor:pointer;margin-right:-10px}
@@ -65,3 +63,22 @@ footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
 .menu a.cur{border-left-color:var(--gold)}
 .menu a:hover{background:var(--ivory)}
 @media(prefers-reduced-motion:reduce){.burger span{transition:none}}
+.body .source{font:500 .92rem/1.5 Inter,system-ui,sans-serif;color:var(--mute);border-top:1px solid var(--line);padding-top:14px;margin-top:1.6em}.body .source b{color:var(--char);font-weight:600}.body .source ol{margin:8px 0 0;padding-left:1.2em;font:inherit}.body .source li{margin:0 0 4px}
+.foot{background:var(--navy);color:var(--ivory);border-top:4px solid var(--gold);padding:40px 0 24px;font-size:.95rem}
+.foot .wrap{display:block}
+.fbrand{display:flex;align-items:center;justify-content:center;gap:12px}
+.fmark{width:44px;height:auto}
+.foot .word{font-size:1.9rem}
+.foot i{font-style:normal;color:var(--gold)}
+.ftag{text-align:center;margin:10px 0 18px;opacity:.8;font-family:"Playfair Display",Georgia,serif;font-size:1rem}
+.fcols{display:grid;grid-template-columns:1fr 1fr;gap:26px 20px;border-top:1px solid rgba(248,245,238,.18);padding-top:26px}
+.fcols h4{margin:0 0 10px;font:600 1rem Inter,system-ui,sans-serif;color:var(--gold)}
+.fcols a{display:block;padding:5px 0;opacity:.88;line-height:1.4}
+.fcols a:hover{opacity:1;color:var(--gold)}
+.fwide{grid-column:1/-1}
+.fbottom{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:30px;padding-top:20px;border-top:1px solid rgba(248,245,238,.18);font-size:.88rem}
+.fbottom p{margin:0;opacity:.8}
+.totop{border:1px solid var(--gold);color:var(--gold);padding:7px 16px;border-radius:999px;font-weight:600}
+.totop:hover{background:var(--gold);color:var(--navy)}
+@media(min-width:780px){.fcols{grid-template-columns:1fr 1fr 1.6fr}.fwide{grid-column:auto}}
+.fsocial{display:flex;justify-content:center;gap:14px;margin-bottom:28px}.fsocial a{width:46px;height:46px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold)}.fsocial a:hover{background:var(--gold);color:var(--navy)}
