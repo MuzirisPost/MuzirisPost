@@ -114,3 +114,13 @@ figcaption{font-size:.82rem;color:var(--mute);padding:8px 18px 0}
 .fcols{grid-column:2;grid-row:1 / span 3;border-top:0;padding-top:0}
 .fbottom{grid-column:1/-1}
 }
+.note{margin:0 0 28px;border:1px solid var(--gold);border-radius:8px;background:#fff;max-width:700px}
+.note summary{list-style:none;cursor:pointer;padding:14px 18px;font-weight:600;color:var(--navy);display:flex;justify-content:space-between;align-items:center;gap:12px}
+.note summary::-webkit-details-marker{display:none}
+.note summary::after{content:"+";font-size:1.5rem;line-height:1;color:var(--gold);font-weight:500}
+.note[open] summary::after{content:"\2212"}
+.note summary:hover{background:var(--ivory);border-radius:8px}
+.notebody{padding:0 18px 6px;border-top:1px solid var(--line)}
+.notebody p{font:400 1rem/1.65 Inter,system-ui,sans-serif;margin:14px 0}
+.notebody a{border-bottom:2px solid var(--gold);font-weight:600}
+html{scroll-padding-top:12px}
